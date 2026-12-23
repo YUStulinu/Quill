@@ -202,3 +202,7 @@ spend their time elsewhere:
 ## License
 
 MIT
+
+---
+
+[Commit history](https://github.com/YUStulinu/Quill/commits/main/) · [Contributors](https://github.com/YUStulinu/Quill/graphs/contributors)
